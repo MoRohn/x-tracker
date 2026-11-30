@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-version="approve-v15">
+<html lang="en" data-version="approve-v16">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -141,7 +141,7 @@ button.discard{background:transparent;border:1px solid var(--line);color:var(--t
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
-const APP_VERSION="approve-v15";
+const APP_VERSION="approve-v16";
 const LS="xt-approvals-key-v1";
 const LD="xt-discarded-v1";
 const LSDONE="xt-sentdone-v1";  // keys confirmed "Sent" on this device: {key:{t,opt}}
@@ -252,6 +252,7 @@ function clearResolved(key){const o=getRes(); delete o[key]; setRes(o);}
 const HISTORY_MS=24*36e5;
 function resolvedMs(d){
   const loc=getRes()[d.key]; if(loc!=null) return +loc;
+  if(isLate(d)){const e=Date.now()+replyLeft(d); if(isFinite(e)) return e;}
   const dn=getDone()[d.key]; if(dn&&dn.t) return +dn.t;
   const q=getQ().find(x=>x.key===d.key); if(q&&q.t) return +q.t;
   if(d.status==="posted"&&d.post_id){const t=tsFromId(d.post_id); if(t) return t;}
@@ -265,7 +266,12 @@ const isSentDone=d=>open_(d)&&!SYNCED.has(d.key)&&(SYNCED_SENT.has(d.key)||!!get
 const UNDO_MS=30000;
 const isSynced=d=>open_(d)&&SYNCED.has(d.key);
 const isLocalDiscard=d=>open_(d)&&!SYNCED.has(d.key)&&getLD().includes(d.key);
-const isPending=d=>open_(d)&&!SYNCED.has(d.key)&&!getLD().includes(d.key)&&!isSentDone(d);
+// v16: a reply whose 2h window has passed leaves Pending on load (and live, on the 30s tick) even before the
+// next publish marks it expired; it shows in History as "Expired · window passed". Kept in Pending only if
+// Rohn already tapped Post on it (so the "Did it post?" prompt is not lost).
+const isWin=d=>d.type==="reply"||d.format==="reply"||d.format==="reply_back"||(d.format==="launch_quote"&&!!d.expires_at);
+const isLate=d=>open_(d)&&isWin(d)&&!SYNCED.has(d.key)&&!getLD().includes(d.key)&&!isSentDone(d)&&!sentInfo(d.key)&&replyLeft(d)<=0;
+const isPending=d=>open_(d)&&!SYNCED.has(d.key)&&!getLD().includes(d.key)&&!isSentDone(d)&&!isLate(d);
 function unsyncedItems(){
   const discards=[],sents=[];
   for(const d of DRAFTS){
@@ -393,13 +399,17 @@ const pTime=p=>p&&p.created_at?Date.parse(p.created_at):(p&&p.id?tsFromId(p.id):
 function quoteEmbed(q){if(!q)return "";const ms=pTime(q);return `<div class="qt"><div class="who">${q.author&&q.author.avatar?`<img class="sav" src="${esc(q.author.avatar)}" alt="" referrerpolicy="no-referrer">`:""}<b>${esc(q.author?(q.author.name||q.author.username):"Post")}</b>${q.author&&q.author.verified?`<span class="vf">✓</span>`:""}${q.author?`<span class="h">@${esc(q.author.username)}</span>`:""}${ms?`<span class="t">· <span data-age="${ms}">${ageStr(ms)}</span></span>`:""}</div>${q.replying_to?`<div class="ctx">Replying to ${linkify(q.replying_to)}</div>`:""}<div class="ptext">${linkify(q.text||"")}</div>${mediaGrid(q.media)}<div class="pm"><span>👁 ${nf(q.metrics&&q.metrics.views)}</span><span>♥ ${nf(q.metrics&&q.metrics.likes)}</span><a href="${esc(q.url)}" target="_blank" rel="noopener">Open on X ↗</a></div></div>`;}
 function unavailable(d){const p=d.parent||{};const url=`https://x.com/${(d.target||"i").replace(/^@/,"")}/status/${d.parent_id}`;
   return `<div class="unav">${p.unavailable?`Original post unavailable on X (${esc(p.reason||"deleted or protected")}).`:`Original post not loaded yet.`} <a style="color:var(--c0)" href="${esc(url)}" target="_blank" rel="noopener">Open on X ↗</a></div>`;}
-function windowBadge(ms){return `<span class="win" data-win="${ms}"></span>`;}
+function windowBadge(endMs){return `<span class="win" data-end="${endMs}"></span>`;}
 function updateLive(){
   document.querySelectorAll("[data-age]").forEach(el=>el.textContent=ageStr(+el.dataset.age));
-  document.querySelectorAll("[data-win]").forEach(el=>{const left=2*36e5-(Date.now()-(+el.dataset.win));
+  let crossed=false;
+  document.querySelectorAll("[data-end]").forEach(el=>{const left=(+el.dataset.end)-Date.now();
+    if(left<=0&&el.closest("#pending")){const c=el.closest(".card[data-key]");const dd=c&&DRAFTS.find(x=>x.key===c.dataset.key);if(dd&&isLate(dd))crossed=true;}
     if(left>0){const m=Math.ceil(left/6e4);el.className="win ok";el.textContent=`Reply window: ${m>=60?Math.floor(m/60)+"h "+(m%60)+"m":m+"m"} left`;}
-    else{el.className="win late";el.textContent=`Reply window passed (${ageStr(+el.dataset.win).replace(" ago","")} old)`;}});
+    else{el.className="win late";el.textContent=`Reply window passed ${ageStr(+el.dataset.end)}`;}});
+  if(crossed&&DATA&&!updateLive.busy){updateLive.busy=true;try{render();}finally{updateLive.busy=false;}}   // a reply just ran out of window: move it out of Pending now
 }
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&DATA){render();updateLive();}});
 setInterval(updateLive,30000);
 
 const FMT={artifact:"Free artifact",launch_quote:"Launch quote",repackage:"Winner, new package",thread:"Thread",reply_back:"Reply-back"};
@@ -420,13 +430,13 @@ function card(d,i){
   const pms=p?pTime(p):(d.parent_id?tsFromId(d.parent_id):null);
   const dn=getDone()[d.key];
   const sentN=d.status==="sent_unconfirmed"?(d.chosen_option||0)+1:isSentDone(d)?(SYNCED_SENT.has(d.key)?SYNCED_SENT.get(d.key):dn.opt||0)+1:0;
-  const st=isSynced(d)?["Discarded · synced to Grok Bot","ok"]:isLocalDiscard(d)?["Discarded (this device) · not synced yet","warn"]
+  const st=isLate(d)?["Expired · window passed",""]:isSynced(d)?["Discarded · synced to Grok Bot","ok"]:isLocalDiscard(d)?["Discarded (this device) · not synced yet","warn"]
     :d.status==="sent_unconfirmed"?[`Sent (option ${sentN}) · awaiting X confirm`,"ok"]
     :isSentDone(d)?(SYNCED_SENT.has(d.key)?[`Sent (option ${sentN}) · synced`,"ok"]:[`Sent (option ${sentN}) · this device`,"ok"])
     :(STATUS[d.status]||[d.status,""]);
   const me=(DATA&&DATA.me)||{name:"Rohn Springfield",username:"RohnSpringfield"};
   const head=`<div class="meta"><span class="pill type">${esc(d.type)}</span><b>${esc(d.key)}</b><span>· ${esc(slotET(d.slot))}</span>
-      <span class="pill ${st[1]}">${esc(st[0])}</span>${d.pillar?`<span class="pill">${esc(d.pillar)}</span>`:""}${d.format&&FMT[d.format]?`<span class="pill fmt">${esc(FMT[d.format])}</span>`:""}${replacesPill(d)}${d.type==="reply"&&pms&&isPending(d)?windowBadge(pms):""}</div>${d.why?`<div class="why">Why: ${esc(d.why)}</div>`:""}`;
+      <span class="pill ${st[1]}">${esc(st[0])}</span>${d.pillar?`<span class="pill">${esc(d.pillar)}</span>`:""}${d.format&&FMT[d.format]?`<span class="pill fmt">${esc(FMT[d.format])}</span>`:""}${replacesPill(d)}${isWin(d)&&isPending(d)&&isFinite(replyLeft(d))?windowBadge(Date.now()+replyLeft(d)):""}</div>${d.why?`<div class="why">Why: ${esc(d.why)}</div>`:""}`;
   // parent on top (replies only; quotes embed the parent under the draft, as X does)
   let thread="";
   if(d.type==="reply"){
