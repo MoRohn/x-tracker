@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-version="approve-v16">
+<html lang="en" data-version="approve-v17">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -141,7 +141,7 @@ button.discard{background:transparent;border:1px solid var(--line);color:var(--t
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
-const APP_VERSION="approve-v16";
+const APP_VERSION="approve-v17";
 const LS="xt-approvals-key-v1";
 const LD="xt-discarded-v1";
 const LSDONE="xt-sentdone-v1";  // keys confirmed "Sent" on this device: {key:{t,opt}}
@@ -618,7 +618,29 @@ async function refreshSynced(){
     render();
   }catch(e){}
 }
-document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&DATA){refreshSynced();flushSync({manual:false});}});
+// v17: re-fetch the encrypted drafts when the page comes back to the front and every 2 min while visible.
+// Before v17 the file was read once at open, so a page left open (or a home-screen app resumed) kept showing
+// the first load: new replies published later never appeared, and v16 then hid the old ones as they expired.
+async function reloadDrafts(){
+  if(!KEY||!DATA||reloadDrafts.busy) return;
+  reloadDrafts.busy=true;
+  try{
+    const r=await fetch("drafts.enc.json?v="+Date.now(),{cache:"no-store"}); if(!r.ok) return;
+    const e=await r.json(); if(!e||!e.ct||(ENV&&e.ct===ENV.ct)) return;
+    if(ENV&&(e.salt!==ENV.salt||e.iter!==ENV.iter)) return;   // password rotated: next full load asks again
+    const prev=ENV; ENV=e;
+    let d; try{ d=await decryptWith(KEY); }catch(err){ ENV=prev; return; }
+    const before=new Set(DRAFTS.filter(isPending).map(x=>x.key));
+    SYNC_TOKEN=d.sync_token||SYNC_TOKEN; d=Object.assign({},d); delete d.sync_token;
+    DATA=d; DRAFTS=d.drafts||[];
+    render(); prepMedia();
+    const fresh=DRAFTS.filter(x=>isPending(x)&&!before.has(x.key)).length;
+    if(fresh) toast(fresh===1?"1 new draft":`${fresh} new drafts`,{ms:3000});
+  }catch(err){}
+  finally{reloadDrafts.busy=false;}
+}
+setInterval(()=>{if(document.visibilityState==="visible")reloadDrafts();},120000);
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&DATA){reloadDrafts();refreshSynced();flushSync({manual:false});}});
 $("syncAll").addEventListener("click",()=>{if(syncState!=="syncing")flushSync({manual:true});});
 
 $("unlock").onclick=unlock;$("pw").addEventListener("keydown",e=>{if(e.key==="Enter")unlock();});
