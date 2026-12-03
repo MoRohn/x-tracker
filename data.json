@@ -1,30 +1,30 @@
 {
- "published_et": "Dec 2, 9:18 PM ET",
- "generated_at": "2026-12-02T02:36:17.071357+00:00",
- "generated_et": "Dec 1, 9:36 PM ET",
+ "published_et": "Dec 2, 9:36 PM ET",
+ "generated_at": "2026-12-03T02:35:52.792966+00:00",
+ "generated_et": "Dec 2, 9:35 PM ET",
  "handle": "RohnSpringfield",
  "since_et": "Nov 20, 2026",
- "snapshots": 13,
- "delta_since": "Nov 30 9:34 PM",
+ "snapshots": 14,
+ "delta_since": "Dec 1 9:36 PM",
  "min_n": 5,
  "kpi": {
   "views": {
-   "value": 2943,
-   "delta": 909
+   "value": 3068,
+   "delta": 125
   },
   "posts": {
-   "value": 50,
+   "value": 54,
    "split": {
-    "Original": 25,
-    "Reply": 17,
-    "Quote": 8
+    "Original": 26,
+    "Reply": 18,
+    "Quote": 10
    },
-   "delta": 2
+   "delta": 5
   },
   "followers": {
    "value": 10,
    "goal": 1000,
-   "following": 11,
+   "following": 13,
    "delta": 0
   },
   "median": {
@@ -33,8 +33,8 @@
   },
   "eng_rate": {
    "value": 0.9,
-   "eng": 26,
-   "delta": -0.3
+   "eng": 27,
+   "delta": -0.0
   },
   "top": {
    "id": "2124847190812291350",
@@ -48,94 +48,94 @@
  "windows": {
   "all": {
    "stats": {
-    "n": 50,
-    "views": 2943,
+    "n": 54,
+    "views": 3068,
     "median": 9.5,
-    "eng": 26,
+    "eng": 27,
     "eng_rate": 0.9,
-    "likes": 15
+    "likes": 16
    },
    "median_all": 9.5,
-   "days_active": 10,
+   "days_active": 11,
    "types": [
     {
-     "n": 25,
-     "views": 289,
-     "median": 8,
+     "n": 26,
+     "views": 302,
+     "median": 8.5,
      "eng": 7,
-     "eng_rate": 2.4,
+     "eng_rate": 2.3,
      "likes": 4,
      "name": "Original",
      "enough": true,
-     "mult": 0.8
+     "mult": 0.9
     },
     {
-     "n": 17,
-     "views": 2539,
-     "median": 27,
-     "eng": 15,
+     "n": 18,
+     "views": 2628,
+     "median": 19.5,
+     "eng": 16,
      "eng_rate": 0.6,
-     "likes": 9,
+     "likes": 10,
      "name": "Reply",
      "enough": true,
-     "mult": 2.8
+     "mult": 2.1
     },
     {
-     "n": 8,
-     "views": 115,
-     "median": 9.0,
+     "n": 10,
+     "views": 138,
+     "median": 10.0,
      "eng": 4,
-     "eng_rate": 3.5,
+     "eng_rate": 2.9,
      "likes": 2,
      "name": "Quote",
      "enough": true,
-     "mult": 0.9
+     "mult": 1.1
     }
    ],
    "formats": [
     {
-     "n": 17,
-     "views": 2539,
-     "median": 27,
-     "eng": 15,
+     "n": 18,
+     "views": 2628,
+     "median": 19.5,
+     "eng": 16,
      "eng_rate": 0.6,
-     "likes": 9,
+     "likes": 10,
      "name": "Reply",
      "enough": true,
-     "mult": 2.8
+     "mult": 2.1
     },
     {
-     "n": 5,
-     "views": 78,
-     "median": 14,
+     "n": 6,
+     "views": 86,
+     "median": 11.0,
      "eng": 0,
      "eng_rate": 0.0,
      "likes": 0,
      "name": "Image",
      "enough": true,
-     "mult": 1.5
+     "mult": 1.2
     },
     {
-     "n": 8,
-     "views": 115,
-     "median": 9.0,
+     "n": 10,
+     "views": 138,
+     "median": 10.0,
      "eng": 4,
-     "eng_rate": 3.5,
+     "eng_rate": 2.9,
      "likes": 2,
      "name": "Quote",
      "enough": true,
-     "mult": 0.9
+     "mult": 1.1
     },
     {
      "n": 19,
-     "views": 204,
-     "median": 8,
+     "views": 209,
+     "median": 9,
      "eng": 7,
-     "eng_rate": 3.4,
+     "eng_rate": 3.3,
      "likes": 4,
      "name": "Plain text",
      "enough": true,
-     "mult": 0.8
+     "mult": 0.9
     },
     {
      "n": 1,
@@ -150,22 +150,22 @@
     }
    ],
    "best_format": {
-    "n": 17,
-    "views": 2539,
-    "median": 27,
-    "eng": 15,
+    "n": 18,
+    "views": 2628,
+    "median": 19.5,
+    "eng": 16,
     "eng_rate": 0.6,
-    "likes": 9,
+    "likes": 10,
     "name": "Reply",
     "enough": true,
-    "mult": 2.8
+    "mult": 2.1
    },
    "best_hour": {
     "n": 7,
-    "views": 121,
+    "views": 122,
     "median": 15,
     "eng": 6,
-    "eng_rate": 5.0,
+    "eng_rate": 4.9,
     "likes": 4,
     "name": "6 AM",
     "enough": true,
@@ -173,7 +173,7 @@
    },
    "hour_most_posts": {
     "n": 15,
-    "views": 998,
+    "views": 1000,
     "median": 8,
     "eng": 9,
     "eng_rate": 0.9,
@@ -184,11 +184,11 @@
    },
    "pillars": [
     {
-     "n": 15,
-     "views": 290,
-     "median": 14,
+     "n": 16,
+     "views": 309,
+     "median": 14.5,
      "eng": 6,
-     "eng_rate": 2.1,
+     "eng_rate": 1.9,
      "likes": 3,
      "name": "AI building in practice",
      "target": 25,
@@ -203,23 +203,23 @@
      "likes": 2,
      "name": "Data/systems lessons",
      "target": 15,
-     "share": 12
+     "share": 11
     },
     {
      "n": 5,
-     "views": 99,
+     "views": 100,
      "median": 20,
      "eng": 4,
      "eng_rate": 4.0,
      "likes": 2,
      "name": "Open source & tools",
      "target": 15,
-     "share": 10
+     "share": 9
     },
     {
      "n": 2,
-     "views": 579,
-     "median": 289.5,
+     "views": 601,
+     "median": 300.5,
      "eng": 0,
      "eng_rate": 0.0,
      "likes": 0,
@@ -228,31 +228,31 @@
      "share": 4
     },
     {
-     "n": 5,
-     "views": 739,
-     "median": 7,
-     "eng": 1,
-     "eng_rate": 0.1,
-     "likes": 1,
+     "n": 7,
+     "views": 810,
+     "median": 5,
+     "eng": 2,
+     "eng_rate": 0.2,
+     "likes": 2,
      "name": "Industry & product moves",
      "target": 10,
-     "share": 10
-    },
-    {
-     "n": 0,
-     "views": 0,
-     "median": null,
-     "eng": 0,
-     "eng_rate": null,
-     "likes": 0,
-     "name": "Startups & work",
-     "target": 10,
-     "share": 0
+     "share": 13
     },
     {
      "n": 1,
-     "views": 9,
-     "median": 9,
+     "views": 8,
+     "median": 8,
+     "eng": 0,
+     "eng_rate": 0.0,
+     "likes": 0,
+     "name": "Startups & work",
+     "target": 10,
+     "share": 2
+    },
+    {
+     "n": 1,
+     "views": 11,
+     "median": 11,
      "eng": 0,
      "eng_rate": 0.0,
      "likes": 0,
@@ -264,25 +264,25 @@
    "hooks": [
     {
      "n": 8,
-     "views": 2318,
-     "median": 92.0,
-     "eng": 6,
+     "views": 2405,
+     "median": 92.5,
+     "eng": 7,
      "eng_rate": 0.3,
-     "likes": 4,
+     "likes": 5,
      "name": "One-line answer",
      "enough": true,
      "mult": 9.7
     },
     {
      "n": 2,
-     "views": 81,
-     "median": 40.5,
+     "views": 83,
+     "median": 41.5,
      "eng": 0,
      "eng_rate": 0.0,
      "likes": 0,
      "name": "Data point",
      "enough": false,
-     "mult": 4.3
+     "mult": 4.4
     },
     {
      "n": 4,
@@ -307,15 +307,37 @@
      "mult": 1.6
     },
     {
-     "n": 2,
-     "views": 21,
-     "median": 10.5,
+     "n": 3,
+     "views": 37,
+     "median": 12,
      "eng": 2,
-     "eng_rate": 9.5,
+     "eng_rate": 5.4,
      "likes": 1,
      "name": "Recommendation",
      "enough": false,
-     "mult": 1.1
+     "mult": 1.3
+    },
+    {
+     "n": 5,
+     "views": 94,
+     "median": 8,
+     "eng": 2,
+     "eng_rate": 2.1,
+     "likes": 1,
+     "name": "Personal story / confession",
+     "enough": true,
+     "mult": 0.8
+    },
+    {
+     "n": 12,
+     "views": 152,
+     "median": 8.0,
+     "eng": 4,
+     "eng_rate": 2.6,
+     "likes": 2,
+     "name": "Hot take",
+     "enough": true,
+     "mult": 0.8
     },
     {
      "n": 3,
@@ -329,33 +351,22 @@
      "mult": 0.8
     },
     {
-     "n": 5,
-     "views": 92,
-     "median": 7,
-     "eng": 2,
-     "eng_rate": 2.2,
-     "likes": 1,
-     "name": "Personal story / confession",
-     "enough": true,
-     "mult": 0.7
-    },
-    {
-     "n": 11,
-     "views": 149,
-     "median": 7,
-     "eng": 4,
-     "eng_rate": 2.7,
-     "likes": 2,
-     "name": "Hot take",
-     "enough": true,
-     "mult": 0.7
-    },
-    {
      "n": 6,
-     "views": 65,
-     "median": 4.5,
+     "views": 49,
+     "median": 5.0,
+     "eng": 3,
+     "eng_rate": 6.1,
+     "likes": 2,
+     "name": "Question",
+     "enough": true,
+     "mult": 0.5
+    },
+    {
+     "n": 7,
+     "views": 70,
+     "median": 5,
      "eng": 2,
-     "eng_rate": 3.1,
+     "eng_rate": 2.9,
      "likes": 1,
      "name": "News + takeaway",
      "enough": true,
@@ -371,17 +382,6 @@
      "name": "Framework / list",
      "enough": false,
      "mult": 0.4
-    },
-    {
-     "n": 5,
-     "views": 39,
-     "median": 2,
-     "eng": 3,
-     "eng_rate": 7.7,
-     "likes": 2,
-     "name": "Question",
-     "enough": true,
-     "mult": 0.2
     }
    ],
    "targets": [
@@ -389,34 +389,34 @@
      "target": "@suraj_sharma14",
      "replies": 1,
      "views": 826,
-     "followers": 33181,
-     "parent_views": 215946,
+     "followers": 33269,
+     "parent_views": 216329,
      "parent_replies": 44,
      "capture": 0.38
     },
     {
      "target": "@GoogleDeepMind",
      "replies": 1,
-     "views": 712,
-     "followers": 1639082,
-     "parent_views": 712981,
-     "parent_replies": 387,
-     "capture": 0.1
+     "views": 776,
+     "followers": 1642671,
+     "parent_views": 1352406,
+     "parent_replies": 596,
+     "capture": 0.06
     },
     {
      "target": "@GergelyOrosz",
      "replies": 1,
-     "views": 572,
-     "followers": 371874,
-     "parent_views": 167872,
-     "parent_replies": 139,
-     "capture": 0.34
+     "views": 594,
+     "followers": 372156,
+     "parent_views": 187623,
+     "parent_replies": 145,
+     "capture": 0.32
     },
     {
      "target": "@ChezluiCJar",
      "replies": 1,
      "views": 131,
-     "followers": 1996,
+     "followers": 1992,
      "parent_views": 511,
      "parent_replies": 1,
      "capture": 25.64
@@ -425,26 +425,26 @@
      "target": "@TonyChanBuilds",
      "replies": 2,
      "views": 74,
-     "followers": 3427,
-     "parent_views": 5310,
+     "followers": 3550,
+     "parent_views": 5317,
      "parent_replies": 71,
      "capture": 1.39
     },
     {
      "target": "@ClementDelangue",
      "replies": 1,
-     "views": 67,
-     "followers": 738633,
-     "parent_views": 161744,
-     "parent_replies": 189,
+     "views": 69,
+     "followers": 739026,
+     "parent_views": 177676,
+     "parent_replies": 192,
      "capture": 0.04
     },
     {
      "target": "@omarsar0",
      "replies": 1,
-     "views": 53,
-     "followers": 332249,
-     "parent_views": 10568,
+     "views": 54,
+     "followers": 332386,
+     "parent_views": 10815,
      "parent_replies": 29,
      "capture": 0.5
     },
@@ -452,7 +452,7 @@
      "target": "@brianmcgrath",
      "replies": 1,
      "views": 36,
-     "followers": 10367,
+     "followers": 10377,
      "parent_views": 217,
      "parent_replies": 3,
      "capture": 16.59
@@ -461,7 +461,7 @@
      "target": "@MicroLaunchHQ",
      "replies": 2,
      "views": 34,
-     "followers": 11274,
+     "followers": 11296,
      "parent_views": 2888,
      "parent_replies": 35,
      "capture": 1.18
@@ -470,7 +470,7 @@
      "target": "@Unnati_builds24",
      "replies": 1,
      "views": 12,
-     "followers": 8599,
+     "followers": 8611,
      "parent_views": 770,
      "parent_replies": 8,
      "capture": 1.56
@@ -479,7 +479,7 @@
      "target": "@TomasMann1878",
      "replies": 1,
      "views": 10,
-     "followers": 3364,
+     "followers": 3383,
      "parent_views": 680,
      "parent_replies": 5,
      "capture": 1.47
@@ -488,8 +488,8 @@
      "target": "@Nehakathare",
      "replies": 1,
      "views": 7,
-     "followers": 4422,
-     "parent_views": 18167,
+     "followers": 4430,
+     "parent_views": 18181,
      "parent_replies": 310,
      "capture": 0.04
     },
@@ -497,8 +497,8 @@
      "target": "@anupamrjp",
      "replies": 1,
      "views": 2,
-     "followers": 23771,
-     "parent_views": 3219,
+     "followers": 23824,
+     "parent_views": 3226,
      "parent_replies": 62,
      "capture": 0.06
     },
@@ -506,7 +506,7 @@
      "target": "@BoboLinNotes",
      "replies": 1,
      "views": 2,
-     "followers": 5333,
+     "followers": 5396,
      "parent_views": 205,
      "parent_replies": 4,
      "capture": 0.98
@@ -515,10 +515,19 @@
      "target": "@finnbuilt",
      "replies": 1,
      "views": 1,
-     "followers": 2986,
+     "followers": 3016,
      "parent_views": 252,
      "parent_replies": 5,
      "capture": 0.4
+    },
+    {
+     "target": "@OpenAI",
+     "replies": 1,
+     "views": 0,
+     "followers": 5581414,
+     "parent_views": 2311365,
+     "parent_replies": 1072,
+     "capture": 0.0
     }
    ],
    "by_day": [
@@ -549,7 +558,7 @@
     },
     {
      "label": "Nov 25",
-     "views": 73,
+     "views": 74,
      "posts": 5
     },
     {
@@ -574,23 +583,28 @@
     },
     {
      "label": "Nov 30",
-     "views": 713,
+     "views": 742,
      "posts": 6
     },
     {
      "label": "Dec 1",
-     "views": 721,
+     "views": 787,
      "posts": 2
+    },
+    {
+     "label": "Dec 2",
+     "views": 29,
+     "posts": 4
     }
    ],
    "by_month": [
     {
      "label": "Nov 2026",
-     "views": 2222
+     "views": 2252
     },
     {
      "label": "Dec 2026",
-     "views": 721
+     "views": 816
     }
    ],
    "heat": [
@@ -598,8 +612,8 @@
      0,
      8,
      866,
-     25,
-     699,
+     27,
+     726,
      0,
      0,
      0
@@ -607,9 +621,9 @@
     [
      0,
      0,
-     225,
+     227,
      0,
-     747,
+     811,
      0,
      0,
      0
@@ -617,11 +631,11 @@
     [
      0,
      29,
-     44,
+     45,
+     24,
      0,
      0,
-     0,
-     0,
+     5,
      0
     ],
     [
@@ -677,7 +691,7 @@
     {
      "id": "2127835825505194383",
      "label": "One workstation GPU: assay data stays in lab → @GoogleDeepMind",
-     "views": 712,
+     "views": 776,
      "type": "Reply",
      "et": "Dec 1 1:42 PM",
      "url": "https://x.com/RohnSpringfield/status/2127835825505194383"
@@ -685,7 +699,7 @@
     {
      "id": "2127456382559404416",
      "label": "Roadmaps vs tool churn → @GergelyOrosz",
-     "views": 572,
+     "views": 594,
      "type": "Reply",
      "et": "Nov 30 12:35 PM",
      "url": "https://x.com/RohnSpringfield/status/2127456382559404416"
@@ -701,7 +715,7 @@
     {
      "id": "2127456157266808959",
      "label": "22-33% fewer tool calls = the bill → @ClementDelangue",
-     "views": 67,
+     "views": 69,
      "type": "Reply",
      "et": "Nov 30 12:34 PM",
      "url": "https://x.com/RohnSpringfield/status/2127456157266808959"
@@ -717,7 +731,7 @@
     {
      "id": "2127456580765376807",
      "label": "Code cheap, proof expensive → @omarsar0",
-     "views": 53,
+     "views": 54,
      "type": "Reply",
      "et": "Nov 30 12:35 PM",
      "url": "https://x.com/RohnSpringfield/status/2127456580765376807"
@@ -749,6 +763,14 @@
    ],
    "bottom": [
     {
+     "id": "2128147305878417701",
+     "label": "Price-match demo = where trust is built → @OpenAI",
+     "views": 0,
+     "type": "Reply",
+     "et": "Dec 2 10:20 AM",
+     "url": "https://x.com/RohnSpringfield/status/2128147305878417701"
+    },
+    {
      "id": "2124860285995622631",
      "label": "Distribution as a feature → @finnbuilt",
      "views": 1,
@@ -779,143 +801,135 @@
      "type": "Reply",
      "et": "Nov 21 7:52 AM",
      "url": "https://x.com/RohnSpringfield/status/2124123863130820978"
-    },
-    {
-     "id": "2123780634636087585",
-     "label": "blerbz.com link → @anupamrjp",
-     "views": 2,
-     "type": "Reply",
-     "et": "Nov 20 9:08 AM",
-     "url": "https://x.com/RohnSpringfield/status/2123780634636087585"
     }
    ]
   },
   "7d": {
    "stats": {
-    "n": 18,
-    "views": 1630,
-    "median": 17.5,
-    "eng": 9,
-    "eng_rate": 0.6,
-    "likes": 6
+    "n": 17,
+    "views": 1681,
+    "median": 14,
+    "eng": 5,
+    "eng_rate": 0.3,
+    "likes": 4
    },
-   "median_all": 17.5,
+   "median_all": 14,
    "days_active": 6,
    "types": [
     {
-     "n": 10,
-     "views": 150,
-     "median": 12.5,
-     "eng": 6,
-     "eng_rate": 4.0,
-     "likes": 4,
+     "n": 8,
+     "views": 112,
+     "median": 11.0,
+     "eng": 3,
+     "eng_rate": 2.7,
+     "likes": 2,
      "name": "Original",
      "enough": true,
-     "mult": 0.7
+     "mult": 0.8
     },
     {
-     "n": 4,
-     "views": 1404,
-     "median": 319.5,
-     "eng": 1,
+     "n": 5,
+     "views": 1493,
+     "median": 69,
+     "eng": 2,
      "eng_rate": 0.1,
-     "likes": 1,
+     "likes": 2,
      "name": "Reply",
-     "enough": false,
-     "mult": 18.3
+     "enough": true,
+     "mult": 4.9
     },
     {
      "n": 4,
      "views": 76,
-     "median": 14.0,
-     "eng": 2,
-     "eng_rate": 2.6,
-     "likes": 1,
+     "median": 12.5,
+     "eng": 0,
+     "eng_rate": 0.0,
+     "likes": 0,
      "name": "Quote",
      "enough": false,
-     "mult": 0.8
+     "mult": 0.9
     }
    ],
    "formats": [
     {
-     "n": 4,
-     "views": 1404,
-     "median": 319.5,
-     "eng": 1,
+     "n": 5,
+     "views": 1493,
+     "median": 69,
+     "eng": 2,
      "eng_rate": 0.1,
-     "likes": 1,
+     "likes": 2,
      "name": "Reply",
-     "enough": false,
-     "mult": 18.3
+     "enough": true,
+     "mult": 4.9
     },
     {
      "n": 4,
      "views": 76,
-     "median": 14.0,
-     "eng": 2,
-     "eng_rate": 2.6,
-     "likes": 1,
+     "median": 12.5,
+     "eng": 0,
+     "eng_rate": 0.0,
+     "likes": 0,
      "name": "Quote",
      "enough": false,
+     "mult": 0.9
+    },
+    {
+     "n": 6,
+     "views": 90,
+     "median": 11.0,
+     "eng": 3,
+     "eng_rate": 3.3,
+     "likes": 2,
+     "name": "Plain text",
+     "enough": true,
      "mult": 0.8
     },
     {
-     "n": 8,
-     "views": 130,
-     "median": 13.0,
-     "eng": 6,
-     "eng_rate": 4.6,
-     "likes": 4,
-     "name": "Plain text",
-     "enough": true,
-     "mult": 0.7
-    },
-    {
      "n": 2,
-     "views": 20,
-     "median": 10.0,
+     "views": 22,
+     "median": 11.0,
      "eng": 0,
      "eng_rate": 0.0,
      "likes": 0,
      "name": "Image",
      "enough": false,
-     "mult": 0.6
+     "mult": 0.8
     }
    ],
    "best_format": {
-    "n": 8,
-    "views": 130,
-    "median": 13.0,
-    "eng": 6,
-    "eng_rate": 4.6,
-    "likes": 4,
-    "name": "Plain text",
+    "n": 5,
+    "views": 1493,
+    "median": 69,
+    "eng": 2,
+    "eng_rate": 0.1,
+    "likes": 2,
+    "name": "Reply",
     "enough": true,
-    "mult": 0.7
+    "mult": 4.9
    },
    "best_hour": null,
    "hour_most_posts": {
-    "n": 5,
-    "views": 110,
-    "median": 20,
-    "eng": 6,
-    "eng_rate": 5.5,
-    "likes": 4,
-    "name": "6 AM",
-    "enough": true,
-    "mult": 1.1
+    "n": 4,
+    "views": 726,
+    "median": 61.5,
+    "eng": 0,
+    "eng_rate": 0.0,
+    "likes": 0,
+    "name": "12 PM",
+    "enough": false,
+    "mult": 4.4
    },
    "pillars": [
     {
-     "n": 7,
-     "views": 178,
-     "median": 15,
-     "eng": 2,
-     "eng_rate": 1.1,
-     "likes": 1,
+     "n": 5,
+     "views": 168,
+     "median": 16,
+     "eng": 0,
+     "eng_rate": 0.0,
+     "likes": 0,
      "name": "AI building in practice",
      "target": 25,
-     "share": 39
+     "share": 29
     },
     {
      "n": 1,
@@ -929,53 +943,53 @@
      "share": 6
     },
     {
-     "n": 3,
-     "views": 68,
-     "median": 20,
+     "n": 2,
+     "views": 48,
+     "median": 24.0,
      "eng": 3,
-     "eng_rate": 4.4,
+     "eng_rate": 6.2,
      "likes": 2,
      "name": "Open source & tools",
      "target": 15,
-     "share": 17
+     "share": 12
     },
     {
      "n": 2,
-     "views": 579,
-     "median": 289.5,
+     "views": 601,
+     "median": 300.5,
      "eng": 0,
      "eng_rate": 0.0,
      "likes": 0,
      "name": "Builder culture & dev tools",
      "target": 15,
-     "share": 11
+     "share": 12
     },
     {
-     "n": 2,
-     "views": 719,
-     "median": 359.5,
-     "eng": 1,
-     "eng_rate": 0.1,
-     "likes": 1,
+     "n": 4,
+     "views": 790,
+     "median": 7.0,
+     "eng": 2,
+     "eng_rate": 0.3,
+     "likes": 2,
      "name": "Industry & product moves",
      "target": 10,
-     "share": 11
-    },
-    {
-     "n": 0,
-     "views": 0,
-     "median": null,
-     "eng": 0,
-     "eng_rate": null,
-     "likes": 0,
-     "name": "Startups & work",
-     "target": 10,
-     "share": 0
+     "share": 24
     },
     {
      "n": 1,
-     "views": 9,
-     "median": 9,
+     "views": 8,
+     "median": 8,
+     "eng": 0,
+     "eng_rate": 0.0,
+     "likes": 0,
+     "name": "Startups & work",
+     "target": 10,
+     "share": 6
+    },
+    {
+     "n": 1,
+     "views": 11,
+     "median": 11,
      "eng": 0,
      "eng_rate": 0.0,
      "likes": 0,
@@ -987,25 +1001,36 @@
    "hooks": [
     {
      "n": 3,
-     "views": 1337,
-     "median": 572,
-     "eng": 1,
+     "views": 1424,
+     "median": 594,
+     "eng": 2,
      "eng_rate": 0.1,
-     "likes": 1,
+     "likes": 2,
      "name": "One-line answer",
      "enough": false,
-     "mult": 32.7
+     "mult": 42.4
     },
     {
      "n": 2,
-     "views": 81,
-     "median": 40.5,
+     "views": 83,
+     "median": 41.5,
      "eng": 0,
      "eng_rate": 0.0,
      "likes": 0,
      "name": "Data point",
      "enough": false,
-     "mult": 2.3
+     "mult": 3.0
+    },
+    {
+     "n": 1,
+     "views": 16,
+     "median": 16,
+     "eng": 0,
+     "eng_rate": 0.0,
+     "likes": 0,
+     "name": "Recommendation",
+     "enough": false,
+     "mult": 1.1
     },
     {
      "n": 3,
@@ -1016,38 +1041,49 @@
      "likes": 2,
      "name": "Problem-first",
      "enough": false,
-     "mult": 0.9
+     "mult": 1.1
     },
     {
-     "n": 6,
-     "views": 107,
-     "median": 13.5,
-     "eng": 2,
-     "eng_rate": 1.9,
-     "likes": 1,
-     "name": "Hot take",
-     "enough": true,
-     "mult": 0.8
-    },
-    {
-     "n": 3,
-     "views": 35,
-     "median": 9,
-     "eng": 3,
-     "eng_rate": 8.6,
-     "likes": 2,
+     "n": 2,
+     "views": 19,
+     "median": 9.5,
+     "eng": 0,
+     "eng_rate": 0.0,
+     "likes": 0,
      "name": "Question",
      "enough": false,
-     "mult": 0.5
+     "mult": 0.7
     },
     {
      "n": 1,
-     "views": 7,
-     "median": 7,
+     "views": 9,
+     "median": 9,
      "eng": 0,
      "eng_rate": 0.0,
      "likes": 0,
      "name": "Personal story / confession",
+     "enough": false,
+     "mult": 0.6
+    },
+    {
+     "n": 4,
+     "views": 62,
+     "median": 8.0,
+     "eng": 0,
+     "eng_rate": 0.0,
+     "likes": 0,
+     "name": "Hot take",
+     "enough": false,
+     "mult": 0.6
+    },
+    {
+     "n": 1,
+     "views": 5,
+     "median": 5,
+     "eng": 0,
+     "eng_rate": 0.0,
+     "likes": 0,
+     "name": "News + takeaway",
      "enough": false,
      "mult": 0.4
     }
@@ -1056,46 +1092,50 @@
     {
      "target": "@GoogleDeepMind",
      "replies": 1,
-     "views": 712,
-     "followers": 1639082,
-     "parent_views": 712981,
-     "parent_replies": 387,
-     "capture": 0.1
+     "views": 776,
+     "followers": 1642671,
+     "parent_views": 1352406,
+     "parent_replies": 596,
+     "capture": 0.06
     },
     {
      "target": "@GergelyOrosz",
      "replies": 1,
-     "views": 572,
-     "followers": 371874,
-     "parent_views": 167872,
-     "parent_replies": 139,
-     "capture": 0.34
+     "views": 594,
+     "followers": 372156,
+     "parent_views": 187623,
+     "parent_replies": 145,
+     "capture": 0.32
     },
     {
      "target": "@ClementDelangue",
      "replies": 1,
-     "views": 67,
-     "followers": 738633,
-     "parent_views": 161744,
-     "parent_replies": 189,
+     "views": 69,
+     "followers": 739026,
+     "parent_views": 177676,
+     "parent_replies": 192,
      "capture": 0.04
     },
     {
      "target": "@omarsar0",
      "replies": 1,
-     "views": 53,
-     "followers": 332249,
-     "parent_views": 10568,
+     "views": 54,
+     "followers": 332386,
+     "parent_views": 10815,
      "parent_replies": 29,
      "capture": 0.5
+    },
+    {
+     "target": "@OpenAI",
+     "replies": 1,
+     "views": 0,
+     "followers": 5581414,
+     "parent_views": 2311365,
+     "parent_replies": 1072,
+     "capture": 0.0
     }
    ],
    "by_day": [
-    {
-     "label": "Nov 25",
-     "views": 73,
-     "posts": 5
-    },
     {
      "label": "Nov 26",
      "views": 46,
@@ -1118,23 +1158,28 @@
     },
     {
      "label": "Nov 30",
-     "views": 713,
+     "views": 742,
      "posts": 6
     },
     {
      "label": "Dec 1",
-     "views": 721,
+     "views": 787,
      "posts": 2
+    },
+    {
+     "label": "Dec 2",
+     "views": 29,
+     "posts": 4
     }
    ],
    "by_month": [
     {
      "label": "Nov 2026",
-     "views": 909
+     "views": 865
     },
     {
      "label": "Dec 2026",
-     "views": 721
+     "views": 816
     }
    ],
    "heat": [
@@ -1142,8 +1187,8 @@
      0,
      0,
      0,
-     14,
-     699,
+     16,
+     726,
      0,
      0,
      0
@@ -1151,21 +1196,21 @@
     [
      0,
      0,
-     9,
+     11,
      0,
-     712,
+     776,
      0,
      0,
      0
     ],
     [
      0,
-     29,
-     44,
      0,
      0,
+     24,
      0,
      0,
+     5,
      0
     ],
     [
@@ -1213,7 +1258,7 @@
     {
      "id": "2127835825505194383",
      "label": "One workstation GPU: assay data stays in lab → @GoogleDeepMind",
-     "views": 712,
+     "views": 776,
      "type": "Reply",
      "et": "Dec 1 1:42 PM",
      "url": "https://x.com/RohnSpringfield/status/2127835825505194383"
@@ -1221,7 +1266,7 @@
     {
      "id": "2127456382559404416",
      "label": "Roadmaps vs tool churn → @GergelyOrosz",
-     "views": 572,
+     "views": 594,
      "type": "Reply",
      "et": "Nov 30 12:35 PM",
      "url": "https://x.com/RohnSpringfield/status/2127456382559404416"
@@ -1229,7 +1274,7 @@
     {
      "id": "2127456157266808959",
      "label": "22-33% fewer tool calls = the bill → @ClementDelangue",
-     "views": 67,
+     "views": 69,
      "type": "Reply",
      "et": "Nov 30 12:34 PM",
      "url": "https://x.com/RohnSpringfield/status/2127456157266808959"
@@ -1237,7 +1282,7 @@
     {
      "id": "2127456580765376807",
      "label": "Code cheap, proof expensive → @omarsar0",
-     "views": 53,
+     "views": 54,
      "type": "Reply",
      "et": "Nov 30 12:35 PM",
      "url": "https://x.com/RohnSpringfield/status/2127456580765376807"
@@ -1259,28 +1304,12 @@
      "url": "https://x.com/RohnSpringfield/status/2126274493609889979"
     },
     {
-     "id": "2125547626720342156",
-     "label": "Looking for AI builders to follow (ask)",
-     "views": 24,
-     "type": "Original",
-     "et": "Nov 25 6:10 AM",
-     "url": "https://x.com/RohnSpringfield/status/2125547626720342156"
-    },
-    {
-     "id": "2125518113894515135",
-     "label": "Civilization is building neurons (quote)",
-     "views": 21,
+     "id": "2128129263861727653",
+     "label": "Quote: Ethan Mollick on AI as single-player at work",
+     "views": 16,
      "type": "Quote",
-     "et": "Nov 25 4:13 AM",
-     "url": "https://x.com/RohnSpringfield/status/2125518113894515135"
-    },
-    {
-     "id": "2125550710615929158",
-     "label": "Shirudo: patch lag vs exploit (OpenAI + Cisco)",
-     "views": 20,
-     "type": "Original",
-     "et": "Nov 25 6:22 AM",
-     "url": "https://x.com/RohnSpringfield/status/2125550710615929158"
+     "et": "Dec 2 9:08 AM",
+     "url": "https://x.com/RohnSpringfield/status/2128129263861727653"
     },
     {
      "id": "2126637264126050432",
@@ -1289,40 +1318,40 @@
      "type": "Original",
      "et": "Nov 28 6:20 AM",
      "url": "https://x.com/RohnSpringfield/status/2126637264126050432"
+    },
+    {
+     "id": "2126275685014466821",
+     "label": "Agent evals: pass 3x in a row (ShellBench, image)",
+     "views": 14,
+     "type": "Original",
+     "et": "Nov 27 6:23 AM",
+     "url": "https://x.com/RohnSpringfield/status/2126275685014466821"
+    },
+    {
+     "id": "2126298542734246028",
+     "label": "MCP Tasks GA in Claude",
+     "views": 11,
+     "type": "Original",
+     "et": "Nov 27 7:54 AM",
+     "url": "https://x.com/RohnSpringfield/status/2126298542734246028"
     }
    ],
    "bottom": [
     {
-     "id": "2125512220515676634",
-     "label": "Apps On Demand bingo card (quote)",
-     "views": 2,
+     "id": "2128147305878417701",
+     "label": "Price-match demo = where trust is built → @OpenAI",
+     "views": 0,
+     "type": "Reply",
+     "et": "Dec 2 10:20 AM",
+     "url": "https://x.com/RohnSpringfield/status/2128147305878417701"
+    },
+    {
+     "id": "2128268317060452787",
+     "label": "Quote: Discovery Loop $1.2B seed, AI for science",
+     "views": 5,
      "type": "Quote",
-     "et": "Nov 25 3:49 AM",
-     "url": "https://x.com/RohnSpringfield/status/2125512220515676634"
-    },
-    {
-     "id": "2125523260314202483",
-     "label": "Synapses to silicon (image)",
-     "views": 6,
-     "type": "Original",
-     "et": "Nov 25 4:33 AM",
-     "url": "https://x.com/RohnSpringfield/status/2125523260314202483"
-    },
-    {
-     "id": "2127456926418272300",
-     "label": "ChatGPT turns 4: same chat box, more you can hand it",
-     "views": 7,
-     "type": "Original",
-     "et": "Nov 30 12:37 PM",
-     "url": "https://x.com/RohnSpringfield/status/2127456926418272300"
-    },
-    {
-     "id": "2127427656882782229",
-     "label": "Ahead of the curve, City of Oaks (quote)",
-     "views": 7,
-     "type": "Quote",
-     "et": "Nov 30 10:40 AM",
-     "url": "https://x.com/RohnSpringfield/status/2127427656882782229"
+     "et": "Dec 2 6:21 PM",
+     "url": "https://x.com/RohnSpringfield/status/2128268317060452787"
     },
     {
      "id": "2127420716563743067",
@@ -1331,6 +1360,22 @@
      "type": "Original",
      "et": "Nov 30 10:13 AM",
      "url": "https://x.com/RohnSpringfield/status/2127420716563743067"
+    },
+    {
+     "id": "2128147525081440517",
+     "label": "Unlimited AI vs a 10% raise? (dev survey)",
+     "views": 8,
+     "type": "Original",
+     "et": "Dec 2 10:21 AM",
+     "url": "https://x.com/RohnSpringfield/status/2128147525081440517"
+    },
+    {
+     "id": "2127456926418272300",
+     "label": "ChatGPT turns 4: same chat box, more you can hand it",
+     "views": 9,
+     "type": "Original",
+     "et": "Nov 30 12:37 PM",
+     "url": "https://x.com/RohnSpringfield/status/2127456926418272300"
     }
    ]
   },
@@ -1388,6 +1433,10 @@
   {
    "label": "Dec 1 9:36 PM",
    "followers": 10
+  },
+  {
+   "label": "Dec 2 9:35 PM",
+   "followers": 10
   }
  ],
  "heat_cols": [
@@ -1401,14 +1450,14 @@
   "9p–12a"
  ],
  "funnel": {
-  "drafted": 129,
-  "approved": 25,
-  "posted": 25
+  "drafted": 161,
+  "approved": 27,
+  "posted": 27
  },
  "moves": [
-  "Reply where attention already is: replies on 100K+-view parents got a median 642 views vs 10 on <2K parents. Scout with reply_targets.py.",
-  "Ride the winner: 'Reconciliation: two systems disagree → @suraj_sharma14' did 826 views (30.6x its type median). Next package: standalone original: same insight, plain problem-first hook.",
-  "Lean on replies: median 27 views vs 8 for originals (17 vs 25 posts)."
+  "Reply where attention already is: replies on 100K+-view parents got a median 594 views vs 10 on <2K parents. Scout with reply_targets.py.",
+  "Ride the winner: 'Reconciliation: two systems disagree → @suraj_sharma14' did 826 views (42.4x its type median). Next package: standalone original: same insight, plain problem-first hook.",
+  "Lean on replies: median 19.5 views vs 8.5 for originals (18 vs 26 posts)."
  ],
  "limits": [
   {
@@ -1421,7 +1470,7 @@
   },
   {
    "label": "Follower history",
-   "value": "built from refreshes; 13 snapshot(s) so far, X has no history endpoint"
+   "value": "built from refreshes; 14 snapshot(s) so far, X has no history endpoint"
   },
   {
    "label": "Engagement rate",
@@ -1433,7 +1482,7 @@
   },
   {
    "label": "Classification",
-   "value": "50 of 50 posts hand-classified in classify.json; the rest are keyword guesses"
+   "value": "54 of 54 posts hand-classified in classify.json; the rest are keyword guesses"
   }
  ]
 }
