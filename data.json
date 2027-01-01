@@ -1,25 +1,25 @@
 {
- "published_et": "Dec 31, 9:27 PM ET",
- "generated_at": "2026-12-31T11:41:03.596972+00:00",
- "generated_et": "Dec 31, 6:41 AM ET",
+ "published_et": "Dec 31, 9:35 PM ET",
+ "generated_at": "2027-01-01T02:34:38.308074+00:00",
+ "generated_et": "Dec 31, 9:34 PM ET",
  "handle": "RohnSpringfield",
  "since_et": "Nov 20, 2026",
- "snapshots": 43,
- "delta_since": "Dec 30 9:28 PM",
+ "snapshots": 44,
+ "delta_since": "Dec 31 6:41 AM",
  "min_n": 5,
  "kpi": {
   "views": {
-   "value": 3922,
-   "delta": 1
+   "value": 3944,
+   "delta": 22
   },
   "posts": {
-   "value": 95,
+   "value": 98,
    "split": {
-    "Original": 48,
+    "Original": 50,
     "Reply": 31,
-    "Quote": 16
+    "Quote": 17
    },
-   "delta": 0
+   "delta": 3
   },
   "followers": {
    "value": 10,
@@ -28,8 +28,8 @@
    "delta": 0
   },
   "median": {
-   "value": 10,
-   "delta": 0
+   "value": 10.0,
+   "delta": 0.0
   },
   "eng_rate": {
    "value": 0.9,
@@ -39,7 +39,7 @@
   "top": {
    "id": "2124847190812291350",
    "label": "Reconciliation: two systems disagree → @suraj_sharma14",
-   "views": 828,
+   "views": 830,
    "type": "Reply",
    "et": "Nov 23 7:47 AM",
    "url": "https://x.com/RohnSpringfield/status/2124847190812291350"
@@ -48,19 +48,19 @@
  "windows": {
   "all": {
    "stats": {
-    "n": 95,
-    "views": 3922,
-    "median": 10,
+    "n": 98,
+    "views": 3944,
+    "median": 10.0,
     "eng": 35,
     "eng_rate": 0.9,
     "likes": 17
    },
-   "median_all": 10,
-   "days_active": 30,
+   "median_all": 10.0,
+   "days_active": 31,
    "types": [
     {
-     "n": 48,
-     "views": 913,
+     "n": 50,
+     "views": 924,
      "median": 10.0,
      "eng": 15,
      "eng_rate": 1.6,
@@ -71,7 +71,7 @@
     },
     {
      "n": 31,
-     "views": 2743,
+     "views": 2746,
      "median": 7,
      "eng": 16,
      "eng_rate": 0.6,
@@ -81,9 +81,9 @@
      "mult": 0.7
     },
     {
-     "n": 16,
-     "views": 266,
-     "median": 12.0,
+     "n": 17,
+     "views": 274,
+     "median": 12,
      "eng": 4,
      "eng_rate": 1.5,
      "likes": 2,
@@ -106,7 +106,7 @@
     },
     {
      "n": 13,
-     "views": 189,
+     "views": 191,
      "median": 14,
      "eng": 1,
      "eng_rate": 0.5,
@@ -116,9 +116,9 @@
      "mult": 1.4
     },
     {
-     "n": 16,
-     "views": 266,
-     "median": 12.0,
+     "n": 17,
+     "views": 274,
+     "median": 12,
      "eng": 4,
      "eng_rate": 1.5,
      "likes": 2,
@@ -127,19 +127,19 @@
      "mult": 1.2
     },
     {
-     "n": 33,
-     "views": 694,
-     "median": 10,
+     "n": 35,
+     "views": 703,
+     "median": 8,
      "eng": 14,
      "eng_rate": 2.0,
      "likes": 6,
      "name": "Plain text",
      "enough": true,
-     "mult": 1.0
+     "mult": 0.8
     },
     {
      "n": 31,
-     "views": 2743,
+     "views": 2746,
      "median": 7,
      "eng": 16,
      "eng_rate": 0.6,
@@ -151,7 +151,7 @@
    ],
    "best_format": {
     "n": 13,
-    "views": 189,
+    "views": 191,
     "median": 14,
     "eng": 1,
     "eng_rate": 0.5,
@@ -173,7 +173,7 @@
    },
    "hour_most_posts": {
     "n": 27,
-    "views": 1149,
+    "views": 1155,
     "median": 7,
     "eng": 10,
     "eng_rate": 0.9,
@@ -184,9 +184,9 @@
    },
    "pillars": [
     {
-     "n": 23,
-     "views": 364,
-     "median": 8,
+     "n": 24,
+     "views": 369,
+     "median": 8.0,
      "eng": 6,
      "eng_rate": 1.6,
      "likes": 3,
@@ -196,7 +196,7 @@
     },
     {
      "n": 8,
-     "views": 939,
+     "views": 941,
      "median": 12.5,
      "eng": 4,
      "eng_rate": 0.4,
@@ -206,20 +206,20 @@
      "share": 8
     },
     {
-     "n": 8,
-     "views": 461,
-     "median": 17.5,
+     "n": 9,
+     "views": 465,
+     "median": 15,
      "eng": 9,
-     "eng_rate": 2.0,
+     "eng_rate": 1.9,
      "likes": 3,
      "name": "Open source & tools",
      "target": 15,
-     "share": 8
+     "share": 9
     },
     {
      "n": 9,
-     "views": 712,
-     "median": 12,
+     "views": 714,
+     "median": 13,
      "eng": 2,
      "eng_rate": 0.3,
      "likes": 1,
@@ -236,11 +236,11 @@
      "likes": 2,
      "name": "Industry & product moves",
      "target": 10,
-     "share": 15
+     "share": 14
     },
     {
      "n": 4,
-     "views": 52,
+     "views": 54,
      "median": 9.5,
      "eng": 1,
      "eng_rate": 1.9,
@@ -296,17 +296,6 @@
      "mult": 1.5
     },
     {
-     "n": 35,
-     "views": 748,
-     "median": 11,
-     "eng": 12,
-     "eng_rate": 1.6,
-     "likes": 4,
-     "name": "Hot take",
-     "enough": true,
-     "mult": 1.1
-    },
-    {
      "n": 7,
      "views": 117,
      "median": 11,
@@ -319,7 +308,7 @@
     },
     {
      "n": 5,
-     "views": 106,
+     "views": 108,
      "median": 11,
      "eng": 0,
      "eng_rate": 0.0,
@@ -329,8 +318,19 @@
      "mult": 1.1
     },
     {
+     "n": 38,
+     "views": 765,
+     "median": 10.0,
+     "eng": 12,
+     "eng_rate": 1.6,
+     "likes": 4,
+     "name": "Hot take",
+     "enough": true,
+     "mult": 1.0
+    },
+    {
      "n": 11,
-     "views": 2434,
+     "views": 2436,
      "median": 10,
      "eng": 6,
      "eng_rate": 0.2,
@@ -385,10 +385,10 @@
     },
     {
      "n": 4,
-     "views": 44,
+     "views": 45,
      "median": 4.0,
      "eng": 1,
-     "eng_rate": 2.3,
+     "eng_rate": 2.2,
      "likes": 0,
      "name": "Joke / humor",
      "enough": false,
@@ -399,9 +399,9 @@
     {
      "target": "@suraj_sharma14",
      "replies": 1,
-     "views": 828,
-     "followers": 41088,
-     "parent_views": 222002,
+     "views": 830,
+     "followers": 41111,
+     "parent_views": 222085,
      "parent_replies": 44,
      "capture": 0.37
     },
@@ -409,8 +409,8 @@
      "target": "@GoogleDeepMind",
      "replies": 1,
      "views": 784,
-     "followers": 1702197,
-     "parent_views": 1606582,
+     "followers": 1702997,
+     "parent_views": 1606899,
      "parent_replies": 728,
      "capture": 0.05
     },
@@ -418,8 +418,8 @@
      "target": "@GergelyOrosz",
      "replies": 2,
      "views": 602,
-     "followers": 381768,
-     "parent_views": 296883,
+     "followers": 382147,
+     "parent_views": 296910,
      "parent_replies": 145,
      "capture": 0.2
     },
@@ -436,8 +436,8 @@
      "target": "@TonyChanBuilds",
      "replies": 2,
      "views": 74,
-     "followers": 6642,
-     "parent_views": 5489,
+     "followers": 6737,
+     "parent_views": 5492,
      "parent_replies": 71,
      "capture": 1.35
     },
@@ -445,8 +445,8 @@
      "target": "@ClementDelangue",
      "replies": 1,
      "views": 72,
-     "followers": 756589,
-     "parent_views": 190416,
+     "followers": 756759,
+     "parent_views": 190448,
      "parent_replies": 194,
      "capture": 0.04
     },
@@ -454,34 +454,34 @@
      "target": "@omarsar0",
      "replies": 1,
      "views": 57,
-     "followers": 337132,
-     "parent_views": 11082,
+     "followers": 337231,
+     "parent_views": 11083,
      "parent_replies": 29,
      "capture": 0.51
+    },
+    {
+     "target": "@Synapse366",
+     "replies": 1,
+     "views": 37,
+     "followers": 622,
+     "parent_views": 1127,
+     "parent_replies": 22,
+     "capture": 3.28
     },
     {
      "target": "@brianmcgrath",
      "replies": 1,
      "views": 36,
-     "followers": 11001,
+     "followers": 11004,
      "parent_views": 218,
      "parent_replies": 3,
      "capture": 16.51
     },
     {
-     "target": "@Synapse366",
-     "replies": 1,
-     "views": 36,
-     "followers": 519,
-     "parent_views": 1123,
-     "parent_replies": 22,
-     "capture": 3.21
-    },
-    {
      "target": "@MicroLaunchHQ",
      "replies": 2,
      "views": 34,
-     "followers": 11551,
+     "followers": 11549,
      "parent_views": 2902,
      "parent_replies": 34,
      "capture": 1.17
@@ -490,7 +490,7 @@
      "target": "@Unnati_builds24",
      "replies": 1,
      "views": 15,
-     "followers": 8726,
+     "followers": 8740,
      "parent_views": 793,
      "parent_replies": 8,
      "capture": 1.89
@@ -499,8 +499,8 @@
      "target": "@vasuman",
      "replies": 1,
      "views": 11,
-     "followers": 121804,
-     "parent_views": 105578,
+     "followers": 121853,
+     "parent_views": 105589,
      "parent_replies": 67,
      "capture": 0.01
     },
@@ -508,7 +508,7 @@
      "target": "@TomasMann1878",
      "replies": 1,
      "views": 10,
-     "followers": 4281,
+     "followers": 4290,
      "parent_views": 683,
      "parent_replies": 5,
      "capture": 1.46
@@ -526,26 +526,17 @@
      "target": "@Nehakathare",
      "replies": 1,
      "views": 7,
-     "followers": 8863,
-     "parent_views": 18294,
+     "followers": 8854,
+     "parent_views": 18296,
      "parent_replies": 307,
      "capture": 0.04
-    },
-    {
-     "target": "@adocomplete",
-     "replies": 1,
-     "views": 5,
-     "followers": 39778,
-     "parent_views": 5973,
-     "parent_replies": 26,
-     "capture": 0.08
     },
     {
      "target": "@Zaydenf9",
      "replies": 1,
      "views": 5,
-     "followers": 11545,
-     "parent_views": 124902,
+     "followers": 11564,
+     "parent_views": 124939,
      "parent_replies": 1018,
      "capture": 0.0
     },
@@ -553,17 +544,26 @@
      "target": "@bkyj_x_ryan",
      "replies": 1,
      "views": 5,
-     "followers": 14,
-     "parent_views": 232,
+     "followers": 15,
+     "parent_views": 240,
      "parent_replies": 6,
-     "capture": 2.16
+     "capture": 2.08
+    },
+    {
+     "target": "@sumitdoriya21",
+     "replies": 1,
+     "views": 5,
+     "followers": 13597,
+     "parent_views": 3248,
+     "parent_replies": 11,
+     "capture": 0.15
     },
     {
      "target": "@kimmonismus",
      "replies": 1,
      "views": 4,
-     "followers": 176191,
-     "parent_views": 213131,
+     "followers": 176396,
+     "parent_views": 213144,
      "parent_replies": 311,
      "capture": 0.0
     },
@@ -571,17 +571,17 @@
      "target": "@tomreilly_ai",
      "replies": 1,
      "views": 4,
-     "followers": 3649,
-     "parent_views": 27910,
-     "parent_replies": 410,
+     "followers": 3648,
+     "parent_views": 28738,
+     "parent_replies": 417,
      "capture": 0.01
     },
     {
      "target": "@DigitalTrends",
      "replies": 1,
      "views": 3,
-     "followers": 1765324,
-     "parent_views": 2395,
+     "followers": 1765296,
+     "parent_views": 2396,
      "parent_replies": 3,
      "capture": 0.13
     },
@@ -589,8 +589,8 @@
      "target": "@JamesMalsawm",
      "replies": 1,
      "views": 3,
-     "followers": 13012,
-     "parent_views": 3021,
+     "followers": 13137,
+     "parent_views": 3025,
      "parent_replies": 21,
      "capture": 0.1
     },
@@ -598,7 +598,7 @@
      "target": "@anupamrjp",
      "replies": 1,
      "views": 2,
-     "followers": 24166,
+     "followers": 24156,
      "parent_views": 3250,
      "parent_replies": 61,
      "capture": 0.06
@@ -607,7 +607,7 @@
      "target": "@BoboLinNotes",
      "replies": 1,
      "views": 2,
-     "followers": 6120,
+     "followers": 6122,
      "parent_views": 206,
      "parent_replies": 4,
      "capture": 0.97
@@ -616,8 +616,8 @@
      "target": "@ai_for_success",
      "replies": 1,
      "views": 2,
-     "followers": 83829,
-     "parent_views": 7387,
+     "followers": 83823,
+     "parent_views": 7390,
      "parent_replies": 33,
      "capture": 0.03
     },
@@ -625,7 +625,7 @@
      "target": "@techguei",
      "replies": 1,
      "views": 1,
-     "followers": 2975,
+     "followers": 2968,
      "parent_views": 255,
      "parent_replies": 5,
      "capture": 0.39
@@ -634,8 +634,8 @@
      "target": "@OpenAI",
      "replies": 1,
      "views": 0,
-     "followers": 5801121,
-     "parent_views": 5066411,
+     "followers": 5803341,
+     "parent_views": 5067743,
      "parent_replies": 1466,
      "capture": 0.0
     },
@@ -643,7 +643,7 @@
      "target": "@tomshardware",
      "replies": 1,
      "views": 0,
-     "followers": 151815,
+     "followers": 151878,
      "parent_views": 3339,
      "parent_replies": 2,
      "capture": 0.0
@@ -667,7 +667,7 @@
     },
     {
      "label": "Nov 23",
-     "views": 887,
+     "views": 889,
      "posts": 9
     },
     {
@@ -792,7 +792,7 @@
     },
     {
      "label": "Dec 18",
-     "views": 52,
+     "views": 54,
      "posts": 4
     },
     {
@@ -852,30 +852,30 @@
     },
     {
      "label": "Dec 30",
-     "views": 9,
+     "views": 11,
      "posts": 2
     },
     {
      "label": "Dec 31",
-     "views": 0,
-     "posts": 0
+     "views": 16,
+     "posts": 3
     }
    ],
    "by_month": [
     {
      "label": "Nov 2026",
-     "views": 2280
+     "views": 2282
     },
     {
      "label": "Dec 2026",
-     "views": 1642
+     "views": 1662
     }
    ],
    "heat": [
     [
      0,
      8,
-     868,
+     870,
      79,
      736,
      0,
@@ -895,7 +895,7 @@
     [
      0,
      29,
-     149,
+     151,
      28,
      0,
      0,
@@ -905,7 +905,7 @@
     [
      0,
      0,
-     27,
+     43,
      0,
      5,
      0,
@@ -915,7 +915,7 @@
     [
      0,
      0,
-     227,
+     229,
      33,
      28,
      27,
@@ -947,7 +947,7 @@
     {
      "id": "2124847190812291350",
      "label": "Reconciliation: two systems disagree → @suraj_sharma14",
-     "views": 828,
+     "views": 830,
      "type": "Reply",
      "et": "Nov 23 7:47 AM",
      "url": "https://x.com/RohnSpringfield/status/2124847190812291350"
@@ -1070,19 +1070,19 @@
   },
   "7d": {
    "stats": {
-    "n": 9,
-    "views": 56,
-    "median": 5,
+    "n": 10,
+    "views": 57,
+    "median": 5.0,
     "eng": 0,
     "eng_rate": 0.0,
     "likes": 0
    },
-   "median_all": 5,
+   "median_all": 5.0,
    "days_active": 4,
    "types": [
     {
      "n": 5,
-     "views": 35,
+     "views": 33,
      "median": 5,
      "eng": 0,
      "eng_rate": 0.0,
@@ -1092,79 +1092,79 @@
      "mult": 1.0
     },
     {
-     "n": 3,
-     "views": 12,
-     "median": 4,
+     "n": 4,
+     "views": 17,
+     "median": 4.5,
      "eng": 0,
      "eng_rate": 0.0,
      "likes": 0,
      "name": "Reply",
      "enough": false,
-     "mult": 0.8
+     "mult": 0.9
     },
     {
      "n": 1,
-     "views": 9,
-     "median": 9,
+     "views": 7,
+     "median": 7,
      "eng": 0,
      "eng_rate": 0.0,
      "likes": 0,
      "name": "Quote",
      "enough": false,
-     "mult": 1.8
+     "mult": 1.4
     }
    ],
    "formats": [
     {
      "n": 1,
-     "views": 9,
-     "median": 9,
-     "eng": 0,
-     "eng_rate": 0.0,
-     "likes": 0,
-     "name": "Quote",
-     "enough": false,
-     "mult": 1.8
-    },
-    {
-     "n": 4,
-     "views": 30,
-     "median": 6.5,
-     "eng": 0,
-     "eng_rate": 0.0,
-     "likes": 0,
-     "name": "Plain text",
-     "enough": false,
-     "mult": 1.3
-    },
-    {
-     "n": 1,
-     "views": 5,
-     "median": 5,
+     "views": 7,
+     "median": 7,
      "eng": 0,
      "eng_rate": 0.0,
      "likes": 0,
      "name": "Image",
      "enough": false,
-     "mult": 1.0
+     "mult": 1.4
     },
     {
-     "n": 3,
-     "views": 12,
-     "median": 4,
+     "n": 1,
+     "views": 7,
+     "median": 7,
+     "eng": 0,
+     "eng_rate": 0.0,
+     "likes": 0,
+     "name": "Quote",
+     "enough": false,
+     "mult": 1.4
+    },
+    {
+     "n": 4,
+     "views": 26,
+     "median": 4.5,
+     "eng": 0,
+     "eng_rate": 0.0,
+     "likes": 0,
+     "name": "Plain text",
+     "enough": false,
+     "mult": 0.9
+    },
+    {
+     "n": 4,
+     "views": 17,
+     "median": 4.5,
      "eng": 0,
      "eng_rate": 0.0,
      "likes": 0,
      "name": "Reply",
      "enough": false,
-     "mult": 0.8
+     "mult": 0.9
     }
    ],
    "best_format": null,
    "best_hour": null,
    "hour_most_posts": {
     "n": 6,
-    "views": 26,
+    "views": 28,
     "median": 4.5,
     "eng": 0,
     "eng_rate": 0.0,
@@ -1176,14 +1176,14 @@
    "pillars": [
     {
      "n": 2,
-     "views": 22,
-     "median": 11.0,
+     "views": 18,
+     "median": 9.0,
      "eng": 0,
      "eng_rate": 0.0,
      "likes": 0,
      "name": "AI building in practice",
      "target": 25,
-     "share": 22
+     "share": 20
     },
     {
      "n": 1,
@@ -1194,18 +1194,18 @@
      "likes": 0,
      "name": "Data/systems lessons",
      "target": 15,
-     "share": 11
+     "share": 10
     },
     {
      "n": 1,
-     "views": 8,
-     "median": 8,
+     "views": 4,
+     "median": 4,
      "eng": 0,
      "eng_rate": 0.0,
      "likes": 0,
      "name": "Open source & tools",
      "target": 15,
-     "share": 11
+     "share": 10
     },
     {
      "n": 1,
@@ -1216,7 +1216,7 @@
      "likes": 0,
      "name": "Builder culture & dev tools",
      "target": 15,
-     "share": 11
+     "share": 10
     },
     {
      "n": 1,
@@ -1227,18 +1227,18 @@
      "likes": 0,
      "name": "Industry & product moves",
      "target": 10,
-     "share": 11
+     "share": 10
     },
     {
      "n": 1,
-     "views": 5,
-     "median": 5,
+     "views": 7,
+     "median": 7,
      "eng": 0,
      "eng_rate": 0.0,
      "likes": 0,
      "name": "Startups & work",
      "target": 10,
-     "share": 11
+     "share": 10
     },
     {
      "n": 1,
@@ -1249,31 +1249,31 @@
      "likes": 0,
      "name": "Lighter / community",
      "target": 10,
-     "share": 11
+     "share": 10
     }
    ],
    "hooks": [
     {
-     "n": 3,
-     "views": 25,
-     "median": 9,
+     "n": 2,
+     "views": 11,
+     "median": 5.5,
+     "eng": 0,
+     "eng_rate": 0.0,
+     "likes": 0,
+     "name": "Data point",
+     "enough": false,
+     "mult": 1.1
+    },
+    {
+     "n": 5,
+     "views": 32,
+     "median": 5,
      "eng": 0,
      "eng_rate": 0.0,
      "likes": 0,
      "name": "Hot take",
-     "enough": false,
-     "mult": 1.8
-    },
-    {
-     "n": 1,
-     "views": 8,
-     "median": 8,
-     "eng": 0,
-     "eng_rate": 0.0,
-     "likes": 0,
-     "name": "Personal story / confession",
-     "enough": false,
-     "mult": 1.6
+     "enough": true,
+     "mult": 1.0
     },
     {
      "n": 1,
@@ -1298,17 +1298,6 @@
      "mult": 1.0
     },
     {
-     "n": 2,
-     "views": 9,
-     "median": 4.5,
-     "eng": 0,
-     "eng_rate": 0.0,
-     "likes": 0,
-     "name": "Data point",
-     "enough": false,
-     "mult": 0.9
-    },
-    {
      "n": 1,
      "views": 4,
      "median": 4,
@@ -1325,36 +1314,40 @@
      "target": "@bkyj_x_ryan",
      "replies": 1,
      "views": 5,
-     "followers": 14,
-     "parent_views": 232,
+     "followers": 15,
+     "parent_views": 240,
      "parent_replies": 6,
-     "capture": 2.16
+     "capture": 2.08
+    },
+    {
+     "target": "@sumitdoriya21",
+     "replies": 1,
+     "views": 5,
+     "followers": 13597,
+     "parent_views": 3248,
+     "parent_replies": 11,
+     "capture": 0.15
     },
     {
      "target": "@tomreilly_ai",
      "replies": 1,
      "views": 4,
-     "followers": 3649,
-     "parent_views": 27910,
-     "parent_replies": 410,
+     "followers": 3648,
+     "parent_views": 28738,
+     "parent_replies": 417,
      "capture": 0.01
     },
     {
      "target": "@JamesMalsawm",
      "replies": 1,
      "views": 3,
-     "followers": 13012,
-     "parent_views": 3021,
+     "followers": 13137,
+     "parent_views": 3025,
      "parent_replies": 21,
      "capture": 0.1
     }
    ],
    "by_day": [
-    {
-     "label": "Dec 24",
-     "views": 17,
-     "posts": 2
-    },
     {
      "label": "Dec 25",
      "views": 13,
@@ -1382,19 +1375,19 @@
     },
     {
      "label": "Dec 30",
-     "views": 9,
+     "views": 11,
      "posts": 2
     },
     {
      "label": "Dec 31",
-     "views": 0,
-     "posts": 0
+     "views": 16,
+     "posts": 3
     }
    ],
    "by_month": [
     {
      "label": "Dec 2026",
-     "views": 56
+     "views": 57
     }
    ],
    "heat": [
@@ -1421,7 +1414,7 @@
     [
      0,
      0,
-     9,
+     11,
      0,
      0,
      0,
@@ -1431,11 +1424,11 @@
     [
      0,
      0,
+     16,
      0,
      0,
      0,
      0,
-     17,
      0
     ],
     [
@@ -1479,20 +1472,20 @@
      "url": "https://x.com/RohnSpringfield/status/2136463547592753303"
     },
     {
-     "id": "2136274698690584934",
-     "label": "Feel like I was saying this privately a couple years ago and",
-     "views": 9,
-     "type": "Quote",
-     "et": "Dec 24 8:35 PM",
-     "url": "https://x.com/RohnSpringfield/status/2136274698690584934"
+     "id": "2138252524172058930",
+     "label": "The math behind \"AI creates more jobs\" (chart)",
+     "views": 7,
+     "type": "Original",
+     "et": "Dec 30 7:35 AM",
+     "url": "https://x.com/RohnSpringfield/status/2138252524172058930"
     },
     {
-     "id": "2136276558159782205",
-     "label": "I hope Santa and his elves are using AI this year. I know th",
-     "views": 8,
-     "type": "Original",
-     "et": "Dec 24 8:43 PM",
-     "url": "https://x.com/RohnSpringfield/status/2136276558159782205"
+     "id": "2138605154601673140",
+     "label": "Skills are the new npm packages. The same supply-chain attac",
+     "views": 7,
+     "type": "Quote",
+     "et": "Dec 31 6:56 AM",
+     "url": "https://x.com/RohnSpringfield/status/2138605154601673140"
     },
     {
      "id": "2137890573105188957",
@@ -1511,12 +1504,12 @@
      "url": "https://x.com/RohnSpringfield/status/2137891748957524175"
     },
     {
-     "id": "2138252524172058930",
-     "label": "The math behind \"AI creates more jobs\" (chart)",
+     "id": "2138604639146946773",
+     "label": "@sumitdoriya21 Karpathy's Zero to Hero ends with you coding ",
      "views": 5,
-     "type": "Original",
-     "et": "Dec 30 7:35 AM",
-     "url": "https://x.com/RohnSpringfield/status/2138252524172058930"
+     "type": "Reply",
+     "et": "Dec 31 6:54 AM",
+     "url": "https://x.com/RohnSpringfield/status/2138604639146946773"
     },
     {
      "id": "2137892571032809741",
@@ -1533,6 +1526,14 @@
      "type": "Reply",
      "et": "Dec 30 7:26 AM",
      "url": "https://x.com/RohnSpringfield/status/2138250407105515528"
+    },
+    {
+     "id": "2138606026915971175",
+     "label": "GitHub saw 17.9 billion pushes in the past 12 months. That's",
+     "views": 4,
+     "type": "Original",
+     "et": "Dec 31 6:59 AM",
+     "url": "https://x.com/RohnSpringfield/status/2138606026915971175"
     },
     {
      "id": "2137890817276842400",
@@ -1553,6 +1554,14 @@
      "url": "https://x.com/RohnSpringfield/status/2137890817276842400"
     },
     {
+     "id": "2138606026915971175",
+     "label": "GitHub saw 17.9 billion pushes in the past 12 months. That's",
+     "views": 4,
+     "type": "Original",
+     "et": "Dec 31 6:59 AM",
+     "url": "https://x.com/RohnSpringfield/status/2138606026915971175"
+    },
+    {
      "id": "2138250407105515528",
      "label": "Congrats → @tomreilly_ai",
      "views": 4,
@@ -1569,67 +1578,59 @@
      "url": "https://x.com/RohnSpringfield/status/2137892571032809741"
     },
     {
-     "id": "2138252524172058930",
-     "label": "The math behind \"AI creates more jobs\" (chart)",
+     "id": "2138604639146946773",
+     "label": "@sumitdoriya21 Karpathy's Zero to Hero ends with you coding ",
      "views": 5,
-     "type": "Original",
-     "et": "Dec 30 7:35 AM",
-     "url": "https://x.com/RohnSpringfield/status/2138252524172058930"
-    },
-    {
-     "id": "2137891748957524175",
-     "label": "MotherDuck SQL agent context comparison",
-     "views": 5,
-     "type": "Original",
-     "et": "Dec 29 7:41 AM",
-     "url": "https://x.com/RohnSpringfield/status/2137891748957524175"
+     "type": "Reply",
+     "et": "Dec 31 6:54 AM",
+     "url": "https://x.com/RohnSpringfield/status/2138604639146946773"
     }
    ]
   },
   "30d": {
    "stats": {
-    "n": 47,
-    "views": 1642,
-    "median": 10,
-    "eng": 11,
-    "eng_rate": 0.7,
-    "likes": 4
+    "n": 48,
+    "views": 867,
+    "median": 8.5,
+    "eng": 9,
+    "eng_rate": 1.0,
+    "likes": 2
    },
-   "median_all": 10,
+   "median_all": 8.5,
    "days_active": 21,
    "types": [
     {
-     "n": 24,
+     "n": 25,
      "views": 618,
-     "median": 11.0,
+     "median": 10,
      "eng": 8,
      "eng_rate": 1.3,
      "likes": 2,
      "name": "Original",
      "enough": true,
-     "mult": 1.1
+     "mult": 1.2
     },
     {
-     "n": 15,
-     "views": 878,
-     "median": 5,
-     "eng": 3,
-     "eng_rate": 0.3,
-     "likes": 2,
+     "n": 14,
+     "views": 95,
+     "median": 4.5,
+     "eng": 1,
+     "eng_rate": 1.1,
+     "likes": 0,
      "name": "Reply",
      "enough": true,
      "mult": 0.5
     },
     {
-     "n": 8,
-     "views": 146,
-     "median": 13.0,
+     "n": 9,
+     "views": 154,
+     "median": 13,
      "eng": 0,
      "eng_rate": 0.0,
      "likes": 0,
      "name": "Quote",
      "enough": true,
-     "mult": 1.3
+     "mult": 1.5
     }
    ],
    "formats": [
@@ -1642,48 +1643,48 @@
      "likes": 0,
      "name": "Video",
      "enough": false,
-     "mult": 2.3
+     "mult": 2.7
     },
     {
      "n": 8,
-     "views": 110,
+     "views": 112,
      "median": 14.0,
      "eng": 1,
      "eng_rate": 0.9,
      "likes": 0,
      "name": "Image",
      "enough": true,
-     "mult": 1.4
+     "mult": 1.6
     },
     {
-     "n": 8,
-     "views": 146,
-     "median": 13.0,
+     "n": 9,
+     "views": 154,
+     "median": 13,
      "eng": 0,
      "eng_rate": 0.0,
      "likes": 0,
      "name": "Quote",
      "enough": true,
-     "mult": 1.3
+     "mult": 1.5
     },
     {
-     "n": 15,
-     "views": 485,
-     "median": 10,
+     "n": 16,
+     "views": 483,
+     "median": 8.0,
      "eng": 7,
      "eng_rate": 1.4,
      "likes": 2,
      "name": "Plain text",
      "enough": true,
-     "mult": 1.0
+     "mult": 0.9
     },
     {
-     "n": 15,
-     "views": 878,
-     "median": 5,
-     "eng": 3,
-     "eng_rate": 0.3,
-     "likes": 2,
+     "n": 14,
+     "views": 95,
+     "median": 4.5,
+     "eng": 1,
+     "eng_rate": 1.1,
+     "likes": 0,
      "name": "Reply",
      "enough": true,
      "mult": 0.5
@@ -1691,14 +1692,14 @@
    ],
    "best_format": {
     "n": 8,
-    "views": 110,
+    "views": 112,
     "median": 14.0,
     "eng": 1,
     "eng_rate": 0.9,
     "likes": 0,
     "name": "Image",
     "enough": true,
-    "mult": 1.4
+    "mult": 1.6
    },
    "best_hour": {
     "n": 8,
@@ -1709,30 +1710,30 @@
     "likes": 1,
     "name": "8 AM",
     "enough": true,
-    "mult": 1.7
+    "mult": 2.0
    },
    "hour_most_posts": {
-    "n": 13,
-    "views": 151,
-    "median": 5,
+    "n": 12,
+    "views": 144,
+    "median": 5.0,
     "eng": 1,
     "eng_rate": 0.7,
     "likes": 0,
     "name": "7 AM",
     "enough": true,
-    "mult": 0.5
+    "mult": 0.6
    },
    "pillars": [
     {
-     "n": 8,
-     "views": 61,
-     "median": 8.0,
+     "n": 9,
+     "views": 66,
+     "median": 8,
      "eng": 0,
      "eng_rate": 0.0,
      "likes": 0,
      "name": "AI building in practice",
      "target": 25,
-     "share": 17
+     "share": 19
     },
     {
      "n": 2,
@@ -1746,20 +1747,20 @@
      "share": 4
     },
     {
-     "n": 3,
-     "views": 357,
-     "median": 15,
+     "n": 4,
+     "views": 361,
+     "median": 11.5,
      "eng": 5,
      "eng_rate": 1.4,
      "likes": 1,
      "name": "Open source & tools",
      "target": 15,
-     "share": 6
+     "share": 8
     },
     {
      "n": 7,
-     "views": 109,
-     "median": 12,
+     "views": 111,
+     "median": 13,
      "eng": 2,
      "eng_rate": 1.8,
      "likes": 1,
@@ -1768,37 +1769,37 @@
      "share": 15
     },
     {
-     "n": 10,
-     "views": 866,
-     "median": 9.0,
-     "eng": 2,
-     "eng_rate": 0.2,
-     "likes": 2,
+     "n": 9,
+     "views": 82,
+     "median": 8,
+     "eng": 0,
+     "eng_rate": 0.0,
+     "likes": 0,
      "name": "Industry & product moves",
      "target": 10,
-     "share": 21
+     "share": 19
     },
     {
      "n": 4,
-     "views": 52,
+     "views": 54,
      "median": 9.5,
      "eng": 1,
      "eng_rate": 1.9,
      "likes": 0,
      "name": "Startups & work",
      "target": 10,
-     "share": 9
+     "share": 8
     },
     {
-     "n": 4,
-     "views": 38,
-     "median": 8.0,
+     "n": 3,
+     "views": 27,
+     "median": 5,
      "eng": 0,
      "eng_rate": 0.0,
      "likes": 0,
      "name": "Lighter / community",
      "target": 10,
-     "share": 9
+     "share": 6
     }
    ],
    "hooks": [
@@ -1811,7 +1812,7 @@
      "likes": 0,
      "name": "Recommendation",
      "enough": false,
-     "mult": 1.9
+     "mult": 2.2
     },
     {
      "n": 4,
@@ -1822,7 +1823,7 @@
      "likes": 0,
      "name": "Link drop",
      "enough": false,
-     "mult": 1.9
+     "mult": 2.2
     },
     {
      "n": 2,
@@ -1833,29 +1834,29 @@
      "likes": 0,
      "name": "News + takeaway",
      "enough": false,
-     "mult": 1.6
+     "mult": 1.9
     },
     {
-     "n": 24,
-     "views": 591,
-     "median": 11.5,
+     "n": 27,
+     "views": 608,
+     "median": 10,
      "eng": 8,
-     "eng_rate": 1.4,
+     "eng_rate": 1.3,
      "likes": 2,
      "name": "Hot take",
      "enough": true,
-     "mult": 1.1
+     "mult": 1.2
     },
     {
-     "n": 2,
-     "views": 20,
-     "median": 10.0,
+     "n": 1,
+     "views": 9,
+     "median": 9,
      "eng": 0,
      "eng_rate": 0.0,
      "likes": 0,
      "name": "Question",
      "enough": false,
-     "mult": 1.0
+     "mult": 1.1
     },
     {
      "n": 2,
@@ -1866,29 +1867,29 @@
      "likes": 0,
      "name": "Personal story / confession",
      "enough": false,
-     "mult": 0.8
-    },
-    {
-     "n": 4,
-     "views": 798,
-     "median": 5.0,
-     "eng": 2,
-     "eng_rate": 0.3,
-     "likes": 2,
-     "name": "One-line answer",
-     "enough": false,
-     "mult": 0.5
+     "mult": 0.9
     },
     {
      "n": 3,
-     "views": 20,
-     "median": 5,
+     "views": 22,
+     "median": 7,
      "eng": 0,
      "eng_rate": 0.0,
      "likes": 0,
      "name": "Data point",
      "enough": false,
-     "mult": 0.5
+     "mult": 0.8
+    },
+    {
+     "n": 3,
+     "views": 14,
+     "median": 5,
+     "eng": 0,
+     "eng_rate": 0.0,
+     "likes": 0,
+     "name": "One-line answer",
+     "enough": false,
+     "mult": 0.6
     },
     {
      "n": 1,
@@ -1899,45 +1900,36 @@
      "likes": 0,
      "name": "Framework / list",
      "enough": false,
-     "mult": 0.5
+     "mult": 0.6
     },
     {
      "n": 4,
-     "views": 44,
+     "views": 45,
      "median": 4.0,
      "eng": 1,
-     "eng_rate": 2.3,
+     "eng_rate": 2.2,
      "likes": 0,
      "name": "Joke / humor",
      "enough": false,
-     "mult": 0.4
+     "mult": 0.5
     }
    ],
    "targets": [
     {
-     "target": "@GoogleDeepMind",
-     "replies": 1,
-     "views": 784,
-     "followers": 1702197,
-     "parent_views": 1606582,
-     "parent_replies": 728,
-     "capture": 0.05
-    },
-    {
      "target": "@Synapse366",
      "replies": 1,
-     "views": 36,
-     "followers": 519,
-     "parent_views": 1123,
+     "views": 37,
+     "followers": 622,
+     "parent_views": 1127,
      "parent_replies": 22,
-     "capture": 3.21
+     "capture": 3.28
     },
     {
      "target": "@vasuman",
      "replies": 1,
      "views": 11,
-     "followers": 121804,
-     "parent_views": 105578,
+     "followers": 121853,
+     "parent_views": 105589,
      "parent_replies": 67,
      "capture": 0.01
     },
@@ -1954,26 +1946,17 @@
      "target": "@GergelyOrosz",
      "replies": 1,
      "views": 6,
-     "followers": 381768,
-     "parent_views": 106166,
+     "followers": 382147,
+     "parent_views": 106189,
      "parent_replies": 83,
      "capture": 0.01
-    },
-    {
-     "target": "@adocomplete",
-     "replies": 1,
-     "views": 5,
-     "followers": 39778,
-     "parent_views": 5973,
-     "parent_replies": 26,
-     "capture": 0.08
     },
     {
      "target": "@Zaydenf9",
      "replies": 1,
      "views": 5,
-     "followers": 11545,
-     "parent_views": 124902,
+     "followers": 11564,
+     "parent_views": 124939,
      "parent_replies": 1018,
      "capture": 0.0
     },
@@ -1981,17 +1964,26 @@
      "target": "@bkyj_x_ryan",
      "replies": 1,
      "views": 5,
-     "followers": 14,
-     "parent_views": 232,
+     "followers": 15,
+     "parent_views": 240,
      "parent_replies": 6,
-     "capture": 2.16
+     "capture": 2.08
+    },
+    {
+     "target": "@sumitdoriya21",
+     "replies": 1,
+     "views": 5,
+     "followers": 13597,
+     "parent_views": 3248,
+     "parent_replies": 11,
+     "capture": 0.15
     },
     {
      "target": "@kimmonismus",
      "replies": 1,
      "views": 4,
-     "followers": 176191,
-     "parent_views": 213131,
+     "followers": 176396,
+     "parent_views": 213144,
      "parent_replies": 311,
      "capture": 0.0
     },
@@ -1999,17 +1991,17 @@
      "target": "@tomreilly_ai",
      "replies": 1,
      "views": 4,
-     "followers": 3649,
-     "parent_views": 27910,
-     "parent_replies": 410,
+     "followers": 3648,
+     "parent_views": 28738,
+     "parent_replies": 417,
      "capture": 0.01
     },
     {
      "target": "@DigitalTrends",
      "replies": 1,
      "views": 3,
-     "followers": 1765324,
-     "parent_views": 2395,
+     "followers": 1765296,
+     "parent_views": 2396,
      "parent_replies": 3,
      "capture": 0.13
     },
@@ -2017,8 +2009,8 @@
      "target": "@JamesMalsawm",
      "replies": 1,
      "views": 3,
-     "followers": 13012,
-     "parent_views": 3021,
+     "followers": 13137,
+     "parent_views": 3025,
      "parent_replies": 21,
      "capture": 0.1
     },
@@ -2026,8 +2018,8 @@
      "target": "@ai_for_success",
      "replies": 1,
      "views": 2,
-     "followers": 83829,
-     "parent_views": 7387,
+     "followers": 83823,
+     "parent_views": 7390,
      "parent_replies": 33,
      "capture": 0.03
     },
@@ -2035,8 +2027,8 @@
      "target": "@OpenAI",
      "replies": 1,
      "views": 0,
-     "followers": 5801121,
-     "parent_views": 5066411,
+     "followers": 5803341,
+     "parent_views": 5067743,
      "parent_replies": 1466,
      "capture": 0.0
     },
@@ -2044,18 +2036,13 @@
      "target": "@tomshardware",
      "replies": 1,
      "views": 0,
-     "followers": 151815,
+     "followers": 151878,
      "parent_views": 3339,
      "parent_replies": 2,
      "capture": 0.0
     }
    ],
    "by_day": [
-    {
-     "label": "Dec 1",
-     "views": 795,
-     "posts": 2
-    },
     {
      "label": "Dec 2",
      "views": 35,
@@ -2138,7 +2125,7 @@
     },
     {
      "label": "Dec 18",
-     "views": 52,
+     "views": 54,
      "posts": 4
     },
     {
@@ -2198,19 +2185,19 @@
     },
     {
      "label": "Dec 30",
-     "views": 9,
+     "views": 11,
      "posts": 2
     },
     {
      "label": "Dec 31",
-     "views": 0,
-     "posts": 0
+     "views": 16,
+     "posts": 3
     }
    ],
    "by_month": [
     {
      "label": "Dec 2026",
-     "views": 1642
+     "views": 867
     }
    ],
    "heat": [
@@ -2227,9 +2214,9 @@
     [
      0,
      0,
-     92,
+     81,
      27,
-     804,
+     20,
      0,
      0,
      0
@@ -2237,7 +2224,7 @@
     [
      0,
      0,
-     103,
+     105,
      28,
      0,
      0,
@@ -2247,7 +2234,7 @@
     [
      0,
      0,
-     27,
+     43,
      0,
      5,
      0,
@@ -2257,7 +2244,7 @@
     [
      0,
      0,
-     52,
+     54,
      13,
      28,
      0,
@@ -2287,14 +2274,6 @@
    ],
    "top": [
     {
-     "id": "2127835825505194383",
-     "label": "One workstation GPU: assay data stays in lab → @GoogleDeepMind",
-     "views": 784,
-     "type": "Reply",
-     "et": "Dec 1 1:42 PM",
-     "url": "https://x.com/RohnSpringfield/status/2127835825505194383"
-    },
-    {
      "id": "2134286148465737946",
      "label": "Elad Gil says sleepwalking into the AI era is OK. It isn't. ",
      "views": 334,
@@ -2313,7 +2292,7 @@
     {
      "id": "2133906962597171368",
      "label": "Sunday agent swarm PR triage = OSS found its intern → @Synapse366",
-     "views": 36,
+     "views": 37,
      "type": "Reply",
      "et": "Dec 18 7:47 AM",
      "url": "https://x.com/RohnSpringfield/status/2133906962597171368"
@@ -2365,6 +2344,14 @@
      "type": "Original",
      "et": "Dec 10 8:25 AM",
      "url": "https://x.com/RohnSpringfield/status/2131017529229226420"
+    },
+    {
+     "id": "2135728341596410257",
+     "label": "Steam already jumped from 21,137 games in 2025 to 35,036 in ",
+     "views": 19,
+     "type": "Quote",
+     "et": "Dec 23 8:24 AM",
+     "url": "https://x.com/RohnSpringfield/status/2135728341596410257"
     }
    ],
    "bottom": [
@@ -2583,6 +2570,10 @@
   {
    "label": "Dec 31 6:41 AM",
    "followers": 10
+  },
+  {
+   "label": "Dec 31 9:34 PM",
+   "followers": 10
   }
  ],
  "heat_cols": [
@@ -2596,12 +2587,12 @@
   "9p–12a"
  ],
  "funnel": {
-  "drafted": 1509,
-  "approved": 52,
-  "posted": 52
+  "drafted": 1566,
+  "approved": 55,
+  "posted": 55
  },
  "moves": [
-  "Ride the winner: 'Reconciliation: two systems disagree → @suraj_sharma14' did 828 views (118.3x its type median). Next package: visual: real chart, screenshot or 10-20s demo clip that explains it before line two.",
+  "Ride the winner: 'Reconciliation: two systems disagree → @suraj_sharma14' did 830 views (118.6x its type median). Next package: visual: real chart, screenshot or 10-20s demo clip that explains it before line two.",
   "Pick fresh threads: @ChezluiCJar, @TonyChanBuilds passed you ≥1% of parent views; @GoogleDeepMind (728 replies), @ClementDelangue (194 replies) passed <0.1%."
  ],
  "limits": [
@@ -2615,7 +2606,7 @@
   },
   {
    "label": "Follower history",
-   "value": "built from refreshes; 43 snapshot(s) so far, X has no history endpoint"
+   "value": "built from refreshes; 44 snapshot(s) so far, X has no history endpoint"
   },
   {
    "label": "Engagement rate",
@@ -2627,7 +2618,7 @@
   },
   {
    "label": "Classification",
-   "value": "69 of 95 posts hand-classified in classify.json; the rest are keyword guesses"
+   "value": "69 of 98 posts hand-classified in classify.json; the rest are keyword guesses"
   }
  ]
 }
